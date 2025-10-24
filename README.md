@@ -6,6 +6,10 @@
 
 A basic code diff editor emo based on Monaco Editor, supporting inline diff display, accept/reject changes, undo operations, and more. Provides a user experience similar to VS Code and Cursor editors.
 
+[Live Demo](https://dimitri-wei-lingfeng.github.io/monaco-inline-diff-editor-with-accept-reject-undo/)
+
+![image](./image.png)
+
 ## ✨ Key Features
 
 ### 🎯 Interactive Operations
