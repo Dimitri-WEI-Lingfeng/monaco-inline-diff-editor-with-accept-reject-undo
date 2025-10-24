@@ -1,0 +1,122 @@
+
+/* Added lines */
+.inline-diff-added-line {
+    background-color: rgba(0, 255, 0, 0.15) !important;
+  }
+  
+  .inline-diff-added-gutter {
+    background-color: rgba(0, 255, 0, 0.3);
+    width: 5px !important;
+    margin-left: 3px;
+  }
+  
+  /* View Zone container */
+  .removed-lines-zone-widget {
+    border-top: 1px solid rgba(255, 0, 0, 0.3);
+    border-bottom: 1px solid rgba(255, 0, 0, 0.3);
+  }
+  
+  /* Deleted line content */
+  .inline-diff-removed-line {
+    color: rgba(255, 255, 255, 0.6);
+    font-style: italic;
+  }
+  
+  /* Hover effect */
+  .removed-lines-zone-widget:hover {
+    background-color: rgba(255, 0, 0, 0.2) !important;
+  }
+  
+  .diff-accept-button,
+  .diff-reject-button {
+    width: 2rem;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 3px;
+    font-size: 12px;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+  }
+  
+  .diff-reject-button {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  .diff-accept-button {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  .diff-accept-button:hover {
+    background-color: rgb(42, 180, 72) !important;
+  }
+  
+  .diff-reject-button:hover {
+    background-color: rgb(220, 58, 74) !important;
+  }
+  
+  .diff-buttons-overlay-widget {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background-color: rgba(60, 60, 60, 0.9);
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-right: 4px;
+  }
+  .diff-buttons-overlay-widget-hidden {
+    display: none !important;
+  }
+  
+  /* Navigation container */
+  .diff-nav-container {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 4px;
+    border-radius: 4px;
+    margin-right: 4px;
+  }
+  
+  /* Navigation buttons */
+  .diff-nav-button {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 3px;
+    background-color: rgba(80, 80, 80, 0.8);
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: all 0.2s;
+  }
+  
+  .diff-nav-button:hover:not(:disabled) {
+    opacity: 1;
+    background-color: rgba(100, 100, 100, 0.9);
+  }
+  
+  .diff-nav-button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+  }
+  
+  /* Index label */
+  .diff-index-label {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 12px;
+    font-family: monospace;
+    min-width: 40px;
+    text-align: center;
+    user-select: none;
+  }
+  
